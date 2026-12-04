@@ -31,7 +31,7 @@ Select the objects to modify then specify the distance or angle. Use set pivot t
 
 2. Click create sketch and select XY plane.   
 
-3.First draw the vertical rectangles for the front legs.
+ 3.First draw the vertical rectangles for the front legs.
 
 <img width="550" height="866" alt="WhatsApp Image 2026-11-30 at 3 59 24 PM" src="https://github.com/user-attachments/assets/e89f73a6-1c0e-4d28-aaf8-2fc2c19f8e07" />
 
