@@ -24,30 +24,32 @@ The inserted elements update with changes to the original design
 Select the objects to modify then specify the distance or angle. Use set pivot to reposition the manipulator
 
 ## PROCEDURE:
-### STEP 1: 
- Identifying the given model.
 
-### STEP 2: Importing the components.
-Firstly, we import all the necessary parts into the assembly project. Here, we use Finger, gear linkage, Secondary Linkage, Base. For, Importing the components into the project, we use the insert derive option in the Insert>Insert Derive.
+1. Open Fusion 360 and select the new file.
 
-### STEP 3: 
-We place the base model onto the X-Y plane.
+2. Click create sketch and select XY plane.   
 
-### STEP 4: Aligning the components
-Then we align the imported, Gear linkage model, in its respective slot of the base.
-For aligning the component onto the base, we use the align option, available in Modify>Align.
-For aligning the component onto the base, we first select the “from” coordinates then we select the “To” coordinates in the given base model. At first, the model might not align properly, so, we use the flip option to bring the component to the desired position.
+3.First draw the vertical rectangles for the front legs.
 
-### STEP 5: 
-We follow the same steps for aligning the components onto their respective      slots on the base component.
+<img width="550" height="866" alt="WhatsApp Image 2026-11-30 at 3 59 24 PM" src="https://github.com/user-attachments/assets/e89f73a6-1c0e-4d28-aaf8-2fc2c19f8e07" />
 
-### Note: 
-If the components do not fit properly into the slots, it can be moved into the slot using the Move option.
+4. Next draw the horizontal rectangle and connect the vertical rectangle.
 
+5. And then create the backward rectangle.
+
+6. create the site for given dimension.
+
+7. click finish sketch and extrude it for 6mm.
+
+<img width="437" height="293" alt="WhatsApp Image 2026-11-30 at 4 00 11 PM" src="https://github.com/user-attachments/assets/9f722eb0-730a-4d5e-90b0-28461e356e37" />
+    
 ## INPUT: 
-![image](https://user-images.githubusercontent.com/113594316/199641859-1ebade5e-7bb4-4047-aa4b-89ae1d934ba0.png)
+
+<img width="540" height="711" alt="WhatsApp Image 2026-12-04 at 3 39 49 PM" src="https://github.com/user-attachments/assets/cf283bb2-4206-451c-b8fb-0e59482ee4d1" />
 
 ## OUTPUT:
+
+<img width="1135" height="781" alt="WhatsApp Image 2026-12-04 at 3 40 02 PM" src="https://github.com/user-attachments/assets/9fa1568c-fb6d-4d60-b3f6-1ffc8eb57814" />
 
 ## RESULT:
 Thus, a design of various parts of a mechanical component and assemble it using a bottom-up approach in orthographic view has been done
